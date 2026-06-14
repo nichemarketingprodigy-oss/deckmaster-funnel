@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:nichemarketingprodigy-oss.github.io)",
+      "Bash(curl -s \"https://nichemarketingprodigy-oss.github.io/deck-masters-site/\")",
+      "Bash(gh auth *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"https://nichemarketingprodigy-oss.github.io/deck-masters-site/free-template/\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"https://nichemarketingprodigy-oss.github.io/deck-masters-site/free-template/index.html\")",
+      "Bash(curl -s \"https://nichemarketingprodigy-oss.github.io/deck-masters-site/free-template/index.html\")",
+      "Bash(cat vite.config.js)",
+      "Bash(cat vite.config.mjs)",
+      "Bash(cat vite.config.ts)",
+      "Bash(curl -s \"https://nichemarketingprodigy-oss.github.io/deck-masters-site/free-template/index.html?$\\(date +%s\\)\")",
+      "mcp__visualize__read_me",
+      "Bash(npx vite *)"
+    ]
+  }
+}
